@@ -1,0 +1,12 @@
+{
+	"id": "precise_inputs",
+	"name": "Precise Inputs",
+	"version": "1.0.0",
+	"author": "Pentatrate",
+	"description": "Allows for more decimals in number inputs.",
+	"config": {},
+	"depends": {
+		"utilitools": ">=1.3.28"
+	},
+	"conflicts": {}
+}
