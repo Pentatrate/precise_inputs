@@ -1,7 +1,7 @@
 {
 	"id": "precise_inputs",
 	"name": "Precise Inputs",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"author": "Pentatrate",
 	"description": "Allows for more decimals in number inputs.",
 	"config": {},
